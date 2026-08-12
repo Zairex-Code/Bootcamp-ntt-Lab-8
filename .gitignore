@@ -1,0 +1,39 @@
+# IntelliJ IDEA
+quarkus-stock-demo/.idea/
+*.iws
+*.iml
+*.ipr
+.idea/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Compilados
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot / Java
+spring.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.temp
+
+# IntelliJ generated
+out/
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
