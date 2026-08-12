@@ -1,7 +1,7 @@
 version: '3.9'
 services:
   mysql:
-    image: mysql:8.4
+    image: mysql:8.0
     container_name: mysql-stock-demo
     environment:
       MYSQL_ROOT_PASSWORD: root
@@ -9,6 +9,6 @@ services:
       MYSQL_USER: stock_user
       MYSQL_PASSWORD: stock_pass
     ports:
-      - "3306:3306"
+      - "3307:3306"
     volumes:
       - ./db-demo.sql:/docker-entrypoint-initdb.d/01-db-demo.sql
