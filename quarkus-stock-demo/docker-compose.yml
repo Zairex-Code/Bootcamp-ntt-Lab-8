@@ -1,14 +1,20 @@
-version: '3.9'
+version: '3.8'
+
 services:
-  mysql:
-    image: mysql:8.4
-    container_name: mysql-stock-demo
+  mysql-db:
+    image: mysql:8.0
+    container_name: quarkus_stock_db
+    restart: always
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: stockdb
-      MYSQL_USER: stock_user
-      MYSQL_PASSWORD: stock_pass
+      MYSQL_DATABASE: stock_db
+      MYSQL_USER: quarkus
+      MYSQL_PASSWORD: quarkus_password
     ports:
       - "3306:3306"
     volumes:
-      - ./db-demo.sql:/docker-entrypoint-initdb.d/01-db-demo.sql
+      - ./db-demo.sql:/docker-entrypoint-initdb.d/db-demo.sql
+      - mysql_stock_data:/var/lib/mysql
+
+volumes:
+  mysql_stock_data:
